@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movimientos - Alke Wallet</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg border-bottom border-secondary mb-4">
+        <div class="container">
+            <a class="navbar-brand text-info fw-bold" href="menu.html">ALKE WALLET</a>
+            <a href="menu.html" class="btn btn-outline-info btn-sm">Volver al Inicio</a>
+        </div>
+    </nav>
+
+    <div class="container pb-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <h3 class="mb-4 text-center">Historial de Operaciones</h3>
+                
+                <div class="card p-3 mb-4 border-secondary shadow-sm">
+                    <label class="form-label small text-muted">Filtrar por tipo de operación:</label>
+                    <select id="filtroTipo" class="form-select border-primary bg-dark">
+                        <option value="todos">Todos los movimientos</option>
+                        <option value="depósito">Depósitos (Ingresos)</option>
+                        <option value="transferencia">Transferencias (Egresos)</option>
+                    </select>
+                </div>
+
+                <div id="listaMovimientos" class="list-group list-group-flush rounded shadow-sm border border-secondary">
+                    </div>
+
+                <div class="mt-4 text-center">
+                    <p class="text-muted small">Mostrando las últimas transacciones registradas en este dispositivo.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

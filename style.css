@@ -1,0 +1,85 @@
+
+:root {
+    --primary-color: #6366f1;    
+    --secondary-color: #a855f7;  
+    --accent-cyan: #00f2ff;      
+    --bg-dark: #0f172a;          
+    --card-bg: #1e293b;          
+    --text-main: #f8fafc;        
+    --text-muted: #94a3b8;       
+}
+
+
+body {
+    background-color: var(--bg-dark) !important;
+    color: var(--text-main);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--accent-cyan) !important;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(0, 242, 255, 0.2);
+}
+
+
+.card {
+    background-color: var(--card-bg) !important;
+    border: 1px solid #334155 !important;
+    color: var(--text-main) !important;
+    border-radius: 1rem;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color)) !important;
+    border: none !important;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(168, 85, 247, 0.4);
+}
+
+.balance-card {
+    background: linear-gradient(135deg, #6366f1 0%, #d946ef 100%) !important;
+}
+
+
+.balance-card h1, .balance-card p {
+    color: white !important;
+}
+
+
+.form-control {
+    background-color: #0b1120 !important; 
+    border: 1px solid #334155 !important;
+    color: white !important;
+}
+
+.form-control:focus {
+    border-color: var(--accent-cyan) !important;
+    box-shadow: 0 0 0 0.25rem rgba(0, 242, 255, 0.15) !important;
+}
+
+.form-floating label {
+    color: var(--text-muted);
+}
+
+
+.list-group-item {
+    background-color: transparent !important;
+    color: var(--text-main) !important;
+    border-color: #334155 !important;
+}
+
+.modal-content {
+    background-color: var(--card-bg) !important;
+    color: var(--text-main) !important;
+    border: 1px solid var(--accent-cyan) !important;
+}
+
+.btn-close {
+    filter: invert(1); 
+}
